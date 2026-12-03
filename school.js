@@ -1,0 +1,150 @@
+/* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
+   start 는 정문 진입로 안쪽, yaw 는 본관 쪽. */
+window.SCHOOL = {
+ "id": "knsu",
+ "short": [
+  "한체대",
+  "KNSU"
+ ],
+ "full": [
+  "한국체육대학교",
+  "Korea National Sport University"
+ ],
+ "campus": [
+  "송파캠퍼스",
+  "Songpa campus"
+ ],
+ "start": [
+  20,
+  196
+ ],
+ "yaw": -3.037,
+ "titles": [
+  [
+   1,
+   "새내기",
+   "Freshman"
+  ],
+  [
+   3,
+   "캠퍼스 산책러",
+   "Campus Stroller"
+  ],
+  [
+   5,
+   "지도 장인",
+   "Campus Cartographer"
+  ],
+  [
+   8,
+   "트랙 새벽반",
+   "Dawn Track Regular"
+  ],
+  [
+   12,
+   "도서관 단골",
+   "Library Regular"
+  ],
+  [
+   16,
+   "체육관 야간 훈련생",
+   "Late-Night Gym Regular"
+  ],
+  [
+   20,
+   "졸업 프로젝트 생존자",
+   "Capstone Survivor"
+  ],
+  [
+   25,
+   "캠퍼스 안내자",
+   "Campus Guide"
+  ],
+  [
+   30,
+   "한체대 전설",
+   "KNSU Legend"
+  ]
+ ],
+ "quests": [
+ {
+  "id": "halls",
+  "t": [
+   "훈련관 세 곳(오륜관, 승리관, 필승관)",
+   "Three training halls (Oryun, Seungni, Pilseung)"
+  ],
+  "rx": "오륜관|승리관|필승관",
+  "goal": 3,
+  "xp": 120
+ },
+ {
+  "id": "sci",
+  "t": [
+   "체육과학관과 실내수영장 들르기",
+   "Drop by the Sport Science Hall and Indoor Pool"
+  ],
+  "rx": "체육과학관|실내수영장",
+  "goal": 2,
+  "xp": 80
+ },
+ {
+  "id": "union",
+  "t": [
+   "본관과 학생회관 찾아가기",
+   "Visit the Main Building and Student Union"
+  ],
+  "rx": "^본관$|학생회관",
+  "goal": 2,
+  "xp": 60
+ },
+ {
+  "id": "dorm",
+  "t": [
+   "생활관과 기숙사 둘러보기",
+   "Tour the residence halls"
+  ],
+  "kind": "dorm",
+  "goal": 2,
+  "xp": 60
+ }
+],
+ "testBuilding": "본관"
+};
+document.documentElement.style.setProperty("--c1", "#0a3d91");
+document.documentElement.style.setProperty("--c2", "#e94e1b");
+/* school-mascot: 학교 색과 상징물(mascot.js, loading.js가 읽는다). 출처는 mascot.source */
+Object.assign(window.SCHOOL, {
+ "colors": {
+  "main": "#c8102e",
+  "accent": "#00a19a"
+ },
+ "mascot": {
+  "kind": "horse",
+  "body": "#ffffff",
+  "dark": "#c9d6e8",
+  "wings": "#e8f0ff",
+  "name": [
+   "천마",
+   "Cheonma"
+  ],
+  "about": [
+   "한체대 마스코트 천마는 하늘을 달리는 말이에요. 본관 앞 천마상과 가을 천마축제에서도 만날 수 있어요.",
+   "KNSU's mascot Cheonma is a sky-running horse. You can also see it as the statue by the main building and at the autumn Cheonma Festival."
+  ],
+  "lines": [
+   [
+    "스트레칭은 하고 뛰는 거죠?",
+    "You did stretch before running, right?"
+   ]
+  ],
+  "source": "https://www.knsu.ac.kr/knsu/info/character.do",
+  "emoji": "🐴"
+ }
+});
+
+/* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
+window.SCHOOL.landmarks = [
+ {"id": "gate", "kind": "gate", "style": "arch", "at": [40.6, 195.4], "name": ["한국체육대학교 정문", "KNSU Main Gate"], "plate": ["한국체육대학교", "KOREA NATIONAL SPORT UNIVERSITY"], "about": ["한국체육대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "KNSU Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "pegasus", "kind": "animal", "at": [-21.1, -37.4], "name": ["천마상", "Pegasus Statue"], "about": ["날개 달린 말, 천마상. 한체대 선수들의 비상을 상징해요.", "The winged horse statue, a symbol of KNSU athletes taking flight."], "animal": {"kind": "horse", "wings": "#f4f1e8"}, "bronze": "#e9e4d8", "size": 3.2},
+ {"id": "olympic", "kind": "obelisk", "at": [-369.8, 136.3], "name": ["88서울올림픽 기념비", "1988 Seoul Olympics Monument"], "about": ["1988 서울올림픽을 기념하는 비. 올림픽공원이 바로 옆이에요.", "A monument to the 1988 Seoul Olympics. Olympic Park is right next door."], "h": 9}
+];

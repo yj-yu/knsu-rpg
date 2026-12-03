@@ -1,0 +1,93 @@
+{
+ "school": "한국체육대학교",
+ "school_en": "Korea National Sport University",
+ "name": "한국체육대학교 송파캠퍼스",
+ "name_en": "Korea National Sport University, Songpa campus",
+ "origin": [
+  127.1311,
+  37.5195
+ ],
+ "bbox": [
+  127.1225,
+  37.5125,
+  127.14,
+  37.5265
+ ],
+ "tiles": [
+  3,
+  3
+ ],
+ "campus_relation": null,
+ "campus_way": 415026013,
+ "kinds": [
+  [
+   "dorm",
+   "생활관|기숙사|학사|BTL|dormitory"
+  ],
+  [
+   "food",
+   "식당|카페|cafeteria|restaurant|cafe|복지관"
+  ],
+  [
+   "library",
+   "도서관|library"
+  ],
+  [
+   "club",
+   "학생회관|체육관|강당|문화관|스포츠|gym|수영장|체조관|필승관|승리관|오륜관|체육과학관"
+  ],
+  [
+   "admin",
+   "본부|본관|행정|admin"
+  ],
+  [
+   "lab",
+   "연구|실험|센터|온실|institute|lab"
+  ]
+ ],
+ "overrides": {
+  "한국체육대학교 본관": {
+   "n": "본관",
+   "en": "Main Building"
+  },
+  "학생회관": {
+   "en": "Student Union"
+  },
+  "오륜관": {
+   "en": "Oryun Hall"
+  },
+  "승리관": {
+   "en": "Seungni Hall"
+  },
+  "필승관": {
+   "en": "Pilseung Hall"
+  },
+  "기숙사": {
+   "en": "Dormitory"
+  },
+  "생활관": {
+   "en": "Residence Hall"
+  },
+  "체육과학관": {
+   "en": "Sport Science Hall"
+  },
+  "실내수영장": {
+   "en": "Indoor Swimming Pool"
+  }
+ },
+ "as_buildings": {
+  "470689432": {
+   "building:levels": "4"
+  },
+  "470689431": {
+   "building:levels": "2",
+   "name": "실내수영장"
+  }
+ },
+ "overrides_osm": {
+  "801847566": {
+   "n": "월계관",
+   "en": "Wolgye Hall"
+  }
+ }
+}

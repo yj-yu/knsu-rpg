@@ -1,0 +1,283 @@
+{
+ "note": "한체대 송파캠퍼스 명소와 역할. 장면은 지어낸 이야기, 실존 인물 이름 금지. 명소 좌표는 campus.json 이름(area, near)으로 찾고 c 는 예비.",
+ "spots": [
+  {
+   "id": "gate",
+   "n": "정문",
+   "r": 24,
+   "d": "양재대로 쪽 정문. 길 건너 올림픽공원역에서 내린 사람들이 이리로 들어온다.",
+   "en": {
+    "n": "Main Gate",
+    "d": "The main gate on Yangjae-daero. People from Olympic Park Station across the road come in here."
+   },
+   "c": [
+    45,
+    218
+   ]
+  },
+  {
+   "id": "field",
+   "n": "대운동장 트랙",
+   "r": 45,
+   "d": "캠퍼스 한가운데 400m 트랙과 축구장. 새벽부터 발소리가 끊이지 않는다.",
+   "en": {
+    "n": "Main Track",
+    "d": "The 400 m track and football pitch in the middle of campus. Footsteps start before dawn."
+   },
+   "c": [
+    12,
+    88
+   ],
+   "area": "한체대 트랙"
+  },
+  {
+   "id": "hockey",
+   "n": "하키장",
+   "r": 32,
+   "d": "인조 잔디 하키장. 공이 스틱에 맞는 딱 소리가 멀리까지 들린다.",
+   "en": {
+    "n": "Hockey Pitch",
+    "d": "An artificial turf hockey pitch. The crack of ball on stick carries a long way."
+   },
+   "c": [
+    -46,
+    -115
+   ],
+   "area": "하키장"
+  },
+  {
+   "id": "dome",
+   "n": "올림픽체조경기장 앞",
+   "r": 30,
+   "d": "1988년 서울 올림픽 때 지은 경기장들이 캠퍼스 바로 옆 올림픽공원에 모여 있다.",
+   "en": {
+    "n": "In front of KSPO Dome",
+    "d": "Venues built for the 1988 Seoul Olympics stand in Olympic Park right next to campus."
+   },
+   "c": [
+    -250,
+    28
+   ],
+   "near": "올림픽체조경기장",
+   "dx": 70,
+   "dz": 0
+  },
+  {
+   "id": "lake",
+   "n": "88호수",
+   "r": 34,
+   "d": "올림픽공원 안 호수. 저녁 산책하는 사람들이 한 바퀴씩 돈다.",
+   "en": {
+    "n": "Lake 88",
+    "d": "A lake inside Olympic Park. Evening walkers do a lap around it."
+   },
+   "c": [
+    -475,
+    -280
+   ],
+   "area": "88호수"
+  }
+ ],
+ "roles": [
+  {
+   "id": "fresh",
+   "icon": "🎒",
+   "n": "새내기",
+   "d": "입학 첫 주. 트랙과 체육관 사이에서 캠퍼스를 익힌다.",
+   "color": "#1a5fb4",
+   "xp": 150,
+   "en": {
+    "n": "Freshman",
+    "d": "Your first week. Learn the campus between the track and the gyms."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문에서 출발하기",
+     "say": "입학 첫 주. 운동화 끈부터 다시 묶는다.",
+     "en": {
+      "t": "Start at the Main Gate",
+      "say": "First week of school. You retie your shoelaces first."
+     }
+    },
+    {
+     "b": "본관",
+     "t": "본관에서 학생증 받기(E)",
+     "say": "창구 앞 줄이 길다. 직원분이 하나하나 웃으며 사진을 확인해 준다.",
+     "en": {
+      "t": "Pick up your student ID at the Main Building (E)",
+      "say": "The line is long. The staff check each photo with a smile."
+     }
+    },
+    {
+     "spot": "field",
+     "t": "대운동장 트랙 한 바퀴",
+     "say": "첫 바퀴는 가볍게. 옆 레인 선배가 페이스를 맞춰 준다.",
+     "en": {
+      "t": "Run one lap of the Main Track",
+      "say": "Easy first lap. A senior in the next lane matches your pace."
+     }
+    },
+    {
+     "b": "학생회관",
+     "t": "학생회관에서 동기 만나기(E)",
+     "say": "종목은 다 다른데 다들 점심 메뉴 고르는 속도는 똑같이 빠르다.",
+     "en": {
+      "t": "Meet classmates at the Student Union (E)",
+      "say": "Everyone plays a different sport, but all of them pick lunch just as fast."
+     }
+    }
+   ]
+  },
+  {
+   "id": "athlete",
+   "icon": "🏅",
+   "n": "학생 선수",
+   "d": "수업과 훈련을 같이 해내는 하루.",
+   "color": "#e94e1b",
+   "xp": 180,
+   "en": {
+    "n": "Student Athlete",
+    "d": "A day of classes and training together."
+   },
+   "steps": [
+    {
+     "b": "승리관",
+     "t": "승리관에서 아침 훈련(E)",
+     "say": "매트 위 공기가 벌써 뜨겁다. 몸 풀기만 20분.",
+     "en": {
+      "t": "Morning practice at Seungni Hall (E)",
+      "say": "The air over the mats is already hot. Twenty minutes just to warm up."
+     }
+    },
+    {
+     "spot": "field",
+     "t": "트랙에서 인터벌 달리기",
+     "say": "400m를 여섯 번. 마지막 바퀴는 코치 선생님 초시계 소리가 더 크게 들린다.",
+     "en": {
+      "t": "Interval runs on the track",
+      "say": "Six times 400 m. On the last lap the coach's stopwatch sounds louder."
+     }
+    },
+    {
+     "b": "본관",
+     "t": "본관 강의실에서 수업 듣기(E)",
+     "say": "운동복 위에 겉옷만 걸치고 들어왔다. 필기는 누구보다 빽빽하다.",
+     "en": {
+      "t": "Attend class in the Main Building (E)",
+      "say": "You came in with a jacket over your training gear. Your notes are the densest in the room."
+     }
+    },
+    {
+     "b": "실내수영장",
+     "t": "실내수영장에서 회복 수영(E)",
+     "say": "천천히 몇 바퀴. 물이 오늘 쌓인 피로를 조금 가져간다.",
+     "en": {
+      "t": "Recovery swim at the Indoor Swimming Pool (E)",
+      "say": "A few slow laps. The water takes away some of today's fatigue."
+     }
+    },
+    {
+     "spot": "hockey",
+     "t": "하키장 저녁 연습 구경",
+     "say": "조명 아래 공이 빠르게 오간다. 내일 경기를 앞둔 팀이다.",
+     "en": {
+      "t": "Watch evening practice at the Hockey Pitch",
+      "say": "The ball zips around under the lights. This team has a match tomorrow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "staff",
+   "icon": "🗂️",
+   "n": "교직원",
+   "d": "교내 대회 하나가 열리기까지 보이지 않는 준비.",
+   "color": "#2f6f4f",
+   "xp": 150,
+   "en": {
+    "n": "Staff",
+    "d": "The unseen work behind one campus competition."
+   },
+   "steps": [
+    {
+     "b": "본관",
+     "t": "본관에서 대회 준비 회의(E)",
+     "say": "경기 시간표, 의무실, 안전 요원 배치까지. 표 한 장에 칸이 수십 개다.",
+     "en": {
+      "t": "Event planning meeting at the Main Building (E)",
+      "say": "Schedule, first aid, safety staff. One sheet with dozens of cells."
+     }
+    },
+    {
+     "spot": "gate",
+     "t": "정문 안내판 확인",
+     "say": "오늘 처음 오는 손님이 길을 잃지 않게 화살표를 하나 더 붙인다.",
+     "en": {
+      "t": "Check the signs at the Main Gate",
+      "say": "You add one more arrow so first-time visitors don't get lost."
+     }
+    },
+    {
+     "spot": "field",
+     "t": "트랙 계측 장비 점검",
+     "say": "결승선 카메라가 제대로 찍히는지 몇 번이고 걸어 본다.",
+     "en": {
+      "t": "Check the timing gear at the track",
+      "say": "You walk past the finish-line camera again and again to make sure it fires."
+     }
+    }
+   ]
+  },
+  {
+   "id": "walker",
+   "icon": "🌇",
+   "n": "저녁 산책객",
+   "d": "올림픽공원에서 캠퍼스까지 이어 걷기.",
+   "color": "#8a5cb8",
+   "xp": 130,
+   "en": {
+    "n": "Evening Walker",
+    "d": "A walk from Olympic Park into campus."
+   },
+   "steps": [
+    {
+     "spot": "lake",
+     "t": "88호수 한 바퀴",
+     "say": "물 위에 노을이 번진다. 러닝 크루가 옆을 지나간다.",
+     "en": {
+      "t": "A lap of Lake 88",
+      "say": "Sunset spreads on the water. A running crew passes by."
+     }
+    },
+    {
+     "spot": "dome",
+     "t": "올림픽체조경기장 앞 지나기",
+     "say": "공연 날인지 줄이 길다. 응원봉 불빛이 벌써 반짝인다.",
+     "en": {
+      "t": "Pass in front of KSPO Dome",
+      "say": "Must be a concert day. The line is long and light sticks are already glowing."
+     }
+    },
+    {
+     "spot": "gate",
+     "t": "정문으로 들어서기",
+     "say": "캠퍼스 안은 아직 훈련 중. 불 켜진 체육관이 많다.",
+     "en": {
+      "t": "Enter through the Main Gate",
+      "say": "Campus is still training. Plenty of gyms with lights on."
+     }
+    },
+    {
+     "spot": "field",
+     "t": "트랙에서 마무리 걷기",
+     "say": "관람석 계단에 앉아 숨을 고른다. 트랙은 밤에도 바쁘다.",
+     "en": {
+      "t": "Cool down on the track",
+      "say": "You catch your breath on the stand steps. The track is busy even at night."
+     }
+    }
+   ]
+  }
+ ]
+}

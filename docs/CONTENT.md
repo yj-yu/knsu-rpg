@@ -12,3 +12,4 @@
 | 천마축제, 체육학과 등록금 면제와 기숙사, 2022년 23개국 47개 기관 자매결연 | 한국어 위키백과 「한국체육대학교」 https://ko.wikipedia.org/wiki/한국체육대학교 , 영어 위키백과 https://en.wikipedia.org/wiki/Korea_National_Sport_University |
 | 상징 조형물 천마상 | 나무위키 「한국체육대학교」 https://namu.wiki/w/한국체육대학교 |
 | 송파 이전 이유(공릉동 공간 부족, 1988 서울올림픽 시설 공사) | 영어 위키백과 「Korea National Sport University」 https://en.wikipedia.org/wiki/Korea_National_Sport_University |
+| 천마축제(2025년 5월 15~16일, 2026년 6월 2일), 게임 속 이달의 행사 | https://www.knsu.ac.kr/knsu/unilife/notice.do?mode=view&articleNo=55726 |

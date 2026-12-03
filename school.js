@@ -148,3 +148,13 @@ window.SCHOOL.landmarks = [
  {"id": "pegasus", "kind": "animal", "at": [-21.1, -37.4], "name": ["천마상", "Pegasus Statue"], "about": ["날개 달린 말, 천마상. 한체대 선수들의 비상을 상징해요.", "The winged horse statue, a symbol of KNSU athletes taking flight."], "animal": {"kind": "horse", "wings": "#f4f1e8"}, "bronze": "#e9e4d8", "size": 3.2},
  {"id": "olympic", "kind": "obelisk", "at": [-369.8, 136.3], "name": ["88서울올림픽 기념비", "1988 Seoul Olympics Monument"], "about": ["1988 서울올림픽을 기념하는 비. 올림픽공원이 바로 옆이에요.", "A monument to the 1988 Seoul Olympics. Olympic Park is right next door."], "h": 9}
 ];
+
+/* 교내 셔틀(공용 school-routes.js): loop는 campus-traffic.js 의 고리 이름, stops는 [id, 한국어, English, 건물 이름, 건물이 없을 때 [x, z], 길에서 물러설 거리] */
+window.SCHOOL.shuttle = Object.assign({ loop: "shuttle", stops: [
+    ["gate", "정문", "Main Gate", null, [45, 218], 3.5],
+    ["hq", "본관", "Main Building", "본관", null, 3.5],
+    ["union", "학생회관", "Student Union", "학생회관", null, 3.5],
+    ["pil", "필승관", "Pilseung Hall", "필승관", null, 3.5],
+    ["seung", "승리관", "Seungni Hall", "승리관", null, 3.5],
+    ["dorm", "생활관", "Residence Hall", "생활관", null, 3.5]
+  ] }, window.SCHOOL.shuttle || {});

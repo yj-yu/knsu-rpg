@@ -10,3 +10,5 @@
 | 건물, 길, 올림픽공원 | OpenStreetMap |
 | 1977년 공릉동 서울대 공대 구내 개교, 1978년 새 건물, 실내 빙상장, 양궁장, 체육과학관(볼링, 실내 테니스, 펜싱), 승리관과 오륜관 종목, 천마제 | 한국민족문화대백과사전 「한국체육대학교」 https://encykorea.aks.ac.kr/Article/E0061445 |
 | 천마축제, 체육학과 등록금 면제와 기숙사, 2022년 23개국 47개 기관 자매결연 | 한국어 위키백과 「한국체육대학교」 https://ko.wikipedia.org/wiki/한국체육대학교 , 영어 위키백과 https://en.wikipedia.org/wiki/Korea_National_Sport_University |
+| 상징 조형물 천마상 | 나무위키 「한국체육대학교」 https://namu.wiki/w/한국체육대학교 |
+| 송파 이전 이유(공릉동 공간 부족, 1988 서울올림픽 시설 공사) | 영어 위키백과 「Korea National Sport University」 https://en.wikipedia.org/wiki/Korea_National_Sport_University |

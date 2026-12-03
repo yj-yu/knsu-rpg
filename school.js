@@ -67,47 +67,57 @@ window.SCHOOL = {
   ]
  ],
  "quests": [
- {
-  "id": "halls",
-  "t": [
-   "훈련관 세 곳(오륜관, 승리관, 필승관)",
-   "Three training halls (Oryun, Seungni, Pilseung)"
-  ],
-  "rx": "오륜관|승리관|필승관",
-  "goal": 3,
-  "xp": 120
- },
- {
-  "id": "sci",
-  "t": [
-   "체육과학관과 실내수영장 들르기",
-   "Drop by the Sport Science Hall and Indoor Pool"
-  ],
-  "rx": "체육과학관|실내수영장",
-  "goal": 2,
-  "xp": 80
- },
- {
-  "id": "union",
-  "t": [
-   "본관과 학생회관 찾아가기",
-   "Visit the Main Building and Student Union"
-  ],
-  "rx": "^본관$|학생회관",
-  "goal": 2,
-  "xp": 60
- },
- {
-  "id": "dorm",
-  "t": [
-   "생활관과 기숙사 둘러보기",
-   "Tour the residence halls"
-  ],
-  "kind": "dorm",
-  "goal": 2,
-  "xp": 60
- }
-],
+  {
+   "id": "halls",
+   "t": [
+    "훈련관 세 곳(오륜관, 승리관, 필승관)",
+    "Three training halls (Oryun, Seungni, Pilseung)"
+   ],
+   "rx": "오륜관|승리관|필승관",
+   "goal": 3,
+   "xp": 120
+  },
+  {
+   "id": "sci",
+   "t": [
+    "체육과학관과 실내수영장 들르기",
+    "Drop by the Sport Science Hall and Indoor Pool"
+   ],
+   "rx": "체육과학관|실내수영장",
+   "goal": 2,
+   "xp": 80
+  },
+  {
+   "id": "union",
+   "t": [
+    "본관과 학생회관 찾아가기",
+    "Visit the Main Building and Student Union"
+   ],
+   "rx": "^본관$|학생회관",
+   "goal": 2,
+   "xp": 60
+  },
+  {
+   "id": "dorm",
+   "t": [
+    "생활관과 기숙사 둘러보기",
+    "Tour the residence halls"
+   ],
+   "kind": "dorm",
+   "goal": 2,
+   "xp": 60
+  },
+  {
+   "id": "clubs",
+   "t": [
+    "동아리방과 체육 시설 4곳",
+    "4 club rooms and sports spots"
+   ],
+   "kind": "club",
+   "goal": 4,
+   "xp": 100
+  }
+ ],
  "testBuilding": "본관"
 };
 document.documentElement.style.setProperty("--c1", "#0a3d91");

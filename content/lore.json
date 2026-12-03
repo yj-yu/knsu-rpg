@@ -1,0 +1,28 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {"t": "새벽 운동 끝나고 아침 먹으면 그게 제 하루의 반이에요.", "en": "Finish dawn training, eat breakfast, and that's half my day done."},
+  {"t": "올림픽공원이 바로 옆이라 쉬는 날에도 결국 거기서 뛰고 있어요.", "en": "Olympic Park is right next door, so even on rest days I end up running there."},
+  {"t": "천마상 앞에서 사진 찍으면 왠지 다음 시합이 잘 풀릴 것 같아요.", "en": "A photo in front of the Pegasus statue somehow feels like luck for the next match."},
+  {"t": "천마축제 때는 다들 운동복 말고 다른 옷 입고 나와서 서로 못 알아봐요.", "en": "During the Cheonma Festival people show up in something other than tracksuits and we don't recognize each other."},
+  {"t": "시합 기간엔 캠퍼스가 조용해요. 다들 전국으로 흩어져 있거든요.", "en": "In competition season the campus goes quiet. Everyone's scattered across the country."},
+  {"t": "제 종목 말고 다른 종목 훈련 구경하는 게 은근 재밌어요.", "en": "Watching other sports train is secretly a lot of fun."},
+  {"t": "부상 없이 한 학기 보내는 게 제 목표예요. 생각보다 어려워요.", "en": "My goal is one semester without an injury. Harder than it sounds."},
+  {"t": "이론 수업도 많아요. 운동만 하는 줄 아셨죠? 저도 그런 줄 알았어요.", "en": "There are plenty of lecture classes too. Thought it was all sports? So did I."},
+  {"t": "근처 지하철역까지 걸어서 금방이에요. 저는 그것도 몸풀기로 쳐요.", "en": "The nearest subway station is a short walk. I count it as a warm-up."},
+  {"t": "봄에 올림픽공원 쪽 잔디가 파래지면 기분까지 가벼워져요.", "en": "When the grass in Olympic Park turns green in spring, I feel lighter too."},
+  {"t": "식단 관리 중이라 친구들이 떡볶이 먹을 때 저는 냄새만 맡아요.", "en": "I'm on a diet plan, so when friends eat tteokbokki I just enjoy the smell."},
+  {"t": "하키장, 양궁장, 빙상장까지 다 있는 학교가 흔하진 않죠.", "en": "Not many schools have a hockey pitch, an archery range and an ice rink all at once."},
+  {"t": "기록이 0.1초 줄면 그날 저녁은 뭘 먹어도 맛있어요.", "en": "Shave a tenth of a second off my time and dinner tastes great no matter what."},
+  {"t": "처음엔 공릉동에 있었대요. 여기로 온 지도 꽤 됐죠.", "en": "They say the school started out in Gongneung-dong. It's been here a good while now."}
+ ],
+ "near": [
+  {"rx": "승리관", "t": "승리관 앞을 지나면 기합 소리가 들려요. 이름 그대로 이기려는 소리죠.", "en": "Walk past Seungni Hall and you hear the shouts. Fitting, since the name means victory."},
+  {"rx": "오륜관", "t": "오륜관엔 역도부터 사이클까지 종목이 많아서 들어갈 때마다 다른 풍경이에요.", "en": "Oryun Hall has everything from weightlifting to cycling, so it looks different every time I walk in."},
+  {"rx": "체육과학관", "t": "체육과학관에 볼링장이 있다고 하면 친구들이 다 놀라요.", "en": "Friends are always surprised there's a bowling alley in the Sports Science Hall."},
+  {"rx": "실내수영장", "t": "수영장 물 냄새가 옷에 배서 어디 가든 제가 왔다는 걸 다들 알아요.", "en": "The pool smell gets into my clothes, so everyone knows when I've arrived."},
+  {"rx": "기숙사|생활관", "t": "기숙사 불은 일찍 꺼져요. 내일 새벽 훈련이 있으니까요.", "en": "Dorm lights go off early. There's dawn training tomorrow."},
+  {"rx": "학생회관", "t": "학생회관 밥은 양이 넉넉해서 좋아요. 운동하는 사람한텐 그게 중요하거든요.", "en": "Student Center meals are generous. That matters when you train all day."},
+  {"rx": "본관", "t": "본관 앞에 서면 송파 하늘이 넓게 보여요.", "en": "Standing in front of the main building, the Songpa sky looks wide open."}
+ ]
+}

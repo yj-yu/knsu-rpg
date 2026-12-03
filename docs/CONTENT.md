@@ -8,3 +8,5 @@
 | 하나뿐인 국립 체육대학교, 동문 메달리스트 | English Wikipedia "Korea National Sport University" |
 | 오륜관, 승리관 훈련 종목, 하키장, 골프장, 실내수영장, 테니스장 | 한국민족문화대백과사전(2009년 자료) |
 | 건물, 길, 올림픽공원 | OpenStreetMap |
+| 1977년 공릉동 서울대 공대 구내 개교, 1978년 새 건물, 실내 빙상장, 양궁장, 체육과학관(볼링, 실내 테니스, 펜싱), 승리관과 오륜관 종목, 천마제 | 한국민족문화대백과사전 「한국체육대학교」 https://encykorea.aks.ac.kr/Article/E0061445 |
+| 천마축제, 체육학과 등록금 면제와 기숙사, 2022년 23개국 47개 기관 자매결연 | 한국어 위키백과 「한국체육대학교」 https://ko.wikipedia.org/wiki/한국체육대학교 , 영어 위키백과 https://en.wikipedia.org/wiki/Korea_National_Sport_University |

@@ -25,4 +25,16 @@
   {"rx": "학생회관", "t": "학생회관 밥은 양이 넉넉해서 좋아요. 운동하는 사람한텐 그게 중요하거든요.", "en": "Student Center meals are generous. That matters when you train all day."},
   {"rx": "본관", "t": "본관 앞에 서면 송파 하늘이 넓게 보여요.", "en": "Standing in front of the main building, the Songpa sky looks wide open."}
  ]
+,
+ "seasons": [
+  {"id": "founding", "months": [3], "icon": "🐎", "t": "개교 기념의 달, 입학식", "en": "Founding month and entrance ceremony", "hint": "본관에 들러 개교 이야기 듣기", "hintEn": "Stop by the Main Building and hear how the school began", "rx": "본관", "xp": 60, "say": "1977년 3월에 문을 열었대요. 신입생도 그때처럼 3월에 들어오고요.", "sayEn": "The school opened in March 1977, and freshmen still arrive in March like back then."},
+  {"id": "midterm", "months": [4, 10], "icon": "📝", "t": "중간고사 기간", "en": "Midterm exams", "hint": "기숙사 책상에서 이론 수업 복습하기", "hintEn": "Review theory class at your dorm desk", "rx": "기숙사|생활관", "xp": 50, "say": "훈련 끝나고 책 펴면 눈이 먼저 감겨요. 그래도 해야죠.", "sayEn": "Open a book after training and your eyes close first. Still have to do it."},
+  {"id": "fest", "months": [5], "icon": "🎉", "t": "축제 주간", "en": "Festival week", "hint": "학생회관 앞 무대 구경 가기", "hintEn": "Go see the stage by the Student Union", "rx": "학생회관", "xp": 60, "say": "축제 날은 운동복 아닌 옷을 입어서 친구 얼굴을 두 번 봐요.", "sayEn": "On festival days nobody's in training gear, so I have to look twice to spot my friends."},
+  {"id": "final", "months": [6, 12], "icon": "📚", "t": "기말고사 기간", "en": "Final exams", "hint": "월계관 강의실에서 시험 보기", "hintEn": "Sit your exam in a Wolgye Hall classroom", "rx": "월계관", "xp": 70, "say": "기말 끝나는 날이 기록 단축한 날보다 더 후련할 때도 있어요.", "sayEn": "Some days, finishing finals feels better than setting a personal best."},
+  {"id": "summer", "months": [7, 8], "icon": "🏊", "t": "여름 방학 훈련", "en": "Summer break training", "hint": "실내수영장에서 한 바퀴 돌기", "hintEn": "Swim a lap at the indoor pool", "rx": "실내수영장", "xp": 50, "say": "방학인데 수영장 레인은 학기 중보다 붐벼요.", "sayEn": "It's vacation, but the pool lanes are busier than during the semester."},
+  {"id": "fall", "months": [9], "icon": "🍁", "t": "2학기 개강", "en": "Fall semester starts", "hint": "체육과학관 들러 새 학기 시간표 맞춰 보기", "hintEn": "Stop by the Sports Science Hall and sort out your new timetable", "rx": "체육과학관", "xp": 40, "say": "개강 첫 주엔 다들 햇볕에 탄 얼굴로 돌아와요.", "sayEn": "First week back, everyone shows up sunburned from summer training."},
+  {"id": "season", "months": [10, 11], "icon": "🏅", "t": "가을 시합 시즌", "en": "Autumn competition season", "hint": "승리관 훈련 소리 들으러 가기", "hintEn": "Go hear the training at Seungni Hall", "rx": "승리관", "xp": 60, "say": "시합 시즌엔 캠퍼스 절반이 지방에 가 있어요. 남은 사람끼리 응원 단톡방을 지켜요.", "sayEn": "In competition season half the campus is out of town. Those of us left keep the cheering group chat alive."},
+  {"id": "winter", "months": [12, 1], "icon": "❄️", "t": "겨울 동계 훈련", "en": "Winter training camp", "hint": "오륜관에서 동계 훈련 구경하기", "hintEn": "Watch winter training at Oryun Hall", "rx": "오륜관", "xp": 60, "say": "밖은 영하인데 오륜관 안은 땀 냄새로 후끈해요.", "sayEn": "It's below freezing outside, but Oryun Hall is steamy with effort."},
+  {"id": "grad", "months": [2], "icon": "🎓", "t": "졸업 시즌", "en": "Graduation season", "hint": "필승관 앞에서 졸업 사진 구경하기", "hintEn": "Watch graduation photos being taken by Pilseung Hall", "rx": "필승관", "xp": 50, "say": "학사모 쓰고도 습관처럼 스트레칭하는 선배를 봤어요.", "sayEn": "I saw a graduate stretching out of habit, cap and gown and all."}
+ ]
 }

@@ -116,6 +116,26 @@ window.SCHOOL = {
    "kind": "club",
    "goal": 4,
    "xp": 100
+  },
+  {
+   "id": "pool",
+   "t": [
+    "실내수영장에서 몸 풀기",
+    "Warm up at the indoor pool"
+   ],
+   "rx": "실내수영장",
+   "goal": 1,
+   "xp": 40
+  },
+  {
+   "id": "laurel",
+   "t": [
+    "월계관에서 이론 수업 듣기",
+    "Sit through a theory class at Wolgye Hall"
+   ],
+   "rx": "월계관",
+   "goal": 1,
+   "xp": 40
   }
  ],
  "testBuilding": "본관"

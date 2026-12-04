@@ -14,7 +14,11 @@
   {"t": "식단 관리 중이라 친구들이 떡볶이 먹을 때 저는 냄새만 맡아요.", "en": "I'm on a diet plan, so when friends eat tteokbokki I just enjoy the smell."},
   {"t": "하키장, 양궁장, 빙상장까지 다 있는 학교가 흔하진 않죠.", "en": "Not many schools have a hockey pitch, an archery range and an ice rink all at once."},
   {"t": "기록이 0.1초 줄면 그날 저녁은 뭘 먹어도 맛있어요.", "en": "Shave a tenth of a second off my time and dinner tastes great no matter what."},
-  {"t": "처음엔 공릉동에 있었대요. 여기로 온 지도 꽤 됐죠.", "en": "They say the school started out in Gongneung-dong. It's been here a good while now."}
+  {"t": "처음엔 공릉동에 있었대요. 여기로 온 지도 꽤 됐죠.", "en": "They say the school started out in Gongneung-dong. It's been here a good while now."},
+  {"t": "송파 둘레길 따라 성내천까지 걸으면 회복 운동으로 딱이에요.", "en": "Walking the Songpa trail down to Seongnaecheon is perfect recovery exercise."},
+  {"t": "주말에 석촌호수 벚꽃 보러 가면 반은 관광객, 반은 동네 주민이에요.", "en": "On a cherry blossom weekend at Seokchon Lake, it's half tourists, half locals."},
+  {"t": "체전 시즌이면 같은 과 친구들이 다 다른 지역 대표로 나가요. 단톡방이 전국 지도가 돼요.", "en": "During the national sports festival, classmates compete for different regions. Our group chat turns into a map of Korea."},
+  {"t": "수업 시간표보다 훈련 시간표를 먼저 외웠어요. 그게 이 학교 신입생 국룰이에요.", "en": "I memorized my training schedule before my class schedule. Freshman rule here."}
  ],
  "near": [
   {"rx": "승리관", "t": "승리관 앞을 지나면 기합 소리가 들려요. 이름 그대로 이기려는 소리죠.", "en": "Walk past Seungni Hall and you hear the shouts. Fitting, since the name means victory."},
@@ -23,7 +27,18 @@
   {"rx": "실내수영장", "t": "수영장 물 냄새가 옷에 배서 어디 가든 제가 왔다는 걸 다들 알아요.", "en": "The pool smell gets into my clothes, so everyone knows when I've arrived."},
   {"rx": "기숙사|생활관", "t": "기숙사 불은 일찍 꺼져요. 내일 새벽 훈련이 있으니까요.", "en": "Dorm lights go off early. There's dawn training tomorrow."},
   {"rx": "학생회관", "t": "학생회관 밥은 양이 넉넉해서 좋아요. 운동하는 사람한텐 그게 중요하거든요.", "en": "Student Center meals are generous. That matters when you train all day."},
-  {"rx": "본관", "t": "본관 앞에 서면 송파 하늘이 넓게 보여요.", "en": "Standing in front of the main building, the Songpa sky looks wide open."}
+  {"rx": "본관", "t": "본관 앞에 서면 송파 하늘이 넓게 보여요.", "en": "Standing in front of the main building, the Songpa sky looks wide open."},
+  {"rx": "^월계관$", "t": "월계관이라는 이름을 보면 시상대 생각부터 나요. 언젠가 진짜 월계관도 써 보고 싶어요.", "en": "The name Laurel Hall makes me think of the podium. Someday I want a real laurel wreath."},
+  {"rx": "^필승관$", "t": "필승관 앞에선 괜히 신발 끈을 한 번 더 묶게 돼요.", "en": "In front of Pilseung Hall, the must-win hall, I always retie my shoelaces once more."},
+  {"rx": "^체조관$", "t": "체조관 매트 냄새 맡으면 착지 연습하던 어린 시절이 떠올라요.", "en": "The smell of gym mats in the gymnastics hall takes me back to practicing landings as a kid."},
+  {"rx": "^하키장$", "t": "하키장에서 공 치는 소리는 멀리서도 들려요. 딱 소리가 경쾌해요.", "en": "You can hear the hockey ball being struck from far away. A crisp crack."},
+  {"rx": "한체대 트랙", "t": "트랙 한 바퀴 돌 때마다 코치님 초시계 소리가 귀에 박혀요.", "en": "Every lap of the track, the click of the coach's stopwatch sticks in my ears."},
+  {"rx": "^축구장$", "t": "비 오는 날 축구장 훈련은 다 끝나고 나면 다들 웃고 있어요. 흙투성이로요.", "en": "After a rainy-day session on the football field, everyone ends up laughing. Covered in mud."},
+  {"rx": "^88호수$|88호수 수변무대", "t": "훈련 끝나고 88호수 따라 천천히 걸으면 다리가 풀려요.", "en": "A slow walk around 88 Lake after training loosens up my legs."},
+  {"rx": "몽촌역사관", "t": "몽촌토성 옆에 학교가 있다니, 백제 사람들도 여기서 뛰어다녔을까요?", "en": "Our school sits next to Mongchon Fortress. Did people in Baekje run around here too?"},
+  {"rx": "K-아트홀", "t": "태권도 공연 보면 발차기가 음악에 딱 맞아요. 연습을 얼마나 했을지 상상도 안 돼요.", "en": "At a taekwondo show the kicks land right on the beat. I can't imagine how much they practiced."},
+  {"rx": "올림픽체조경기장|올림픽홀", "t": "체조경기장에서 공연 있는 날엔 지하철부터 사람이 가득해요.", "en": "On concert days at the Olympic gymnastics arena, the subway is packed from the start."},
+  {"rx": "^벨로드롬$", "t": "벨로드롬 경사 보면 저기서 어떻게 넘어지지 않나 싶어요.", "en": "Looking at the velodrome banking, I wonder how anyone stays upright."}
  ]
 ,
  "seasons": [

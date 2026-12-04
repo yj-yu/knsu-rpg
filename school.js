@@ -193,3 +193,5 @@ window.SCHOOL.menu = [["닭가슴살 샐러드", "Chicken breast salad", "🥗",
 
 /* 화면(공용 갈래 줄 campus-dock.js): 학교 대표 기능을 아래 줄에 바로 꺼내 둔다 */
 window.SCHOOL.ui = Object.assign({ pin: ["race"] }, window.SCHOOL.ui || {});
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 공개 자료에 재료 설명이 거의 없어 1970년대 말 지은 체육 시설 캠퍼스에 흔한 콘크리트 위주로 두고 이름 규칙은 본관, 기숙사만 맞춤
+window.SCHOOL.facades = { mix: { ribbon: .6, brick: .25, stone: .15 }, names: [["본관", "stone"], ["기숙사|생활관", "dorm"]], tint: { ribbon: "#f2ede4" } };

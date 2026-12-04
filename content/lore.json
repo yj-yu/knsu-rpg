@@ -36,5 +36,22 @@
   {"id": "season", "months": [10, 11], "icon": "🏅", "t": "가을 시합 시즌", "en": "Autumn competition season", "hint": "승리관 훈련 소리 들으러 가기", "hintEn": "Go hear the training at Seungni Hall", "rx": "승리관", "xp": 60, "say": "시합 시즌엔 캠퍼스 절반이 지방에 가 있어요. 남은 사람끼리 응원 단톡방을 지켜요.", "sayEn": "In competition season half the campus is out of town. Those of us left keep the cheering group chat alive."},
   {"id": "winter", "months": [12, 1], "icon": "❄️", "t": "겨울 동계 훈련", "en": "Winter training camp", "hint": "오륜관에서 동계 훈련 구경하기", "hintEn": "Watch winter training at Oryun Hall", "rx": "오륜관", "xp": 60, "say": "밖은 영하인데 오륜관 안은 땀 냄새로 후끈해요.", "sayEn": "It's below freezing outside, but Oryun Hall is steamy with effort."},
   {"id": "grad", "months": [2], "icon": "🎓", "t": "졸업 시즌", "en": "Graduation season", "hint": "필승관 앞에서 졸업 사진 구경하기", "hintEn": "Watch graduation photos being taken by Pilseung Hall", "rx": "필승관", "xp": 50, "say": "학사모 쓰고도 습관처럼 스트레칭하는 선배를 봤어요.", "sayEn": "I saw a graduate stretching out of habit, cap and gown and all."}
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {"t": "오늘 기록이 0.1초 줄어든다.", "en": "Today you shave 0.1 seconds off your record."},
+   {"t": "새벽 훈련 알람보다 먼저 눈이 떠진다.", "en": "You wake up before the dawn training alarm."},
+   {"t": "천마상 앞 사진이 한 번에 잘 나온다. 시합 운이 따라온다.", "en": "Your photo by the Pegasus statue comes out first try. Match luck follows."},
+   {"t": "올림픽공원 한 바퀴가 오늘은 유난히 가볍다.", "en": "A lap of Olympic Park feels unusually light today."},
+   {"t": "학생회관 밥이 오늘따라 더 넉넉하다.", "en": "The Student Union portions are even bigger today."},
+   {"t": "다친 데 없이 하루를 마친다. 생각보다 큰 행운이다.", "en": "You finish the day without a single injury. Bigger luck than it sounds."}
+  ],
+  "items": [
+   {"i": "🩹", "n": "스포츠 테이프", "en": {"n": "Sports tape"}},
+   {"i": "🥤", "n": "단백질 셰이크", "en": {"n": "Protein shake"}},
+   {"i": "🐎", "n": "천마 열쇠고리", "en": {"n": "Pegasus keychain"}},
+   {"i": "⏱️", "n": "초시계", "en": {"n": "Stopwatch"}},
+   {"i": "🧴", "n": "근육 크림", "en": {"n": "Muscle rub"}}
+  ]
+ }
 }

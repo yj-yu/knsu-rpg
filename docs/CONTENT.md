@@ -20,3 +20,4 @@
 - 올림픽공원 조각공원, 88서울올림픽 시설: 서울시 내 손안에 서울 https://mediahub.seoul.go.kr/archives/1279704 , https://mediahub.seoul.go.kr/archives/2002378
 - 88호수, 엄지손가락 조각, 벨로드롬, 88잔디마당 자리: OpenStreetMap 이름. 천마상 앞 사진 이야기는 lore.json 소재로 지어낸 것이라 "~라는 사람이 있다"로 썼다.
 - 동아리: 한국체육대학교 2025년 동아리 현황 https://www.knsu.ac.kr/knsu/unilife/years-of-2025.do (보드게임, 요리 칸은 목록에 없어 기본 천막)
+- 응원단: 공개 자료(학교 홈페이지, 언론)에서 이름을 확인하지 못해 응원단(cheer)은 넣지 않았다(2026-12-04). 행사는 lore.json seasons에 있고 출처는 위 표.

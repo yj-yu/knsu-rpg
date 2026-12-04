@@ -261,6 +261,7 @@
    "icon": "🪶",
    "n": "천마 깃털",
    "d": "천마상 날개에서 떨어진 듯한 하얀 깃털. 시합 가방에 넣어 가는 사람이 있다.",
+   "h": "날개 달린 말 조각 근처",
    "at": {
     "c": [
      -21.1,
@@ -270,7 +271,8 @@
    },
    "en": {
     "n": "Cheonma feather",
-    "d": "A white feather, as if dropped from the statue's wings. Some people tuck one in their match bag."
+    "d": "A white feather, as if dropped from the statue's wings. Some people tuck one in their match bag.",
+    "h": "Near the statue of a winged horse"
    }
   },
   {
@@ -278,12 +280,14 @@
    "icon": "🎳",
    "n": "체육과학관 볼링핀",
    "d": "학교 안 볼링장에서 굴러 나온 핀 하나.",
+   "h": "학교 안 볼링장이 있는 건물",
    "at": {
     "near": "^체육과학관$"
    },
    "en": {
     "n": "Bowling pin",
-    "d": "A pin that rolled out of the on-campus bowling alley."
+    "d": "A pin that rolled out of the on-campus bowling alley.",
+    "h": "The building with a bowling alley inside"
    }
   },
   {
@@ -291,12 +295,14 @@
    "icon": "🥽",
    "n": "수경",
    "d": "실내수영장 옆 벤치에 남은 수경. 물 냄새가 아직 배어 있다.",
+   "h": "물 냄새 나는 실내 레인 옆",
    "at": {
     "near": "^실내수영장$"
    },
    "en": {
     "n": "Swim goggles",
-    "d": "Goggles left on a bench by the pool. They still smell of chlorine."
+    "d": "Goggles left on a bench by the pool. They still smell of chlorine.",
+    "h": "Beside the indoor lanes that smell of water"
    }
   },
   {
@@ -304,13 +310,15 @@
    "icon": "🏑",
    "n": "하키 스틱",
    "d": "캠퍼스 하키장에서 쓰던 스틱. 하키장 있는 학교는 흔하지 않다.",
+   "h": "흔치 않은 스틱 종목 경기장",
    "at": {
     "spot": "hockey",
     "area": "^하키장$"
    },
    "en": {
     "n": "Hockey stick",
-    "d": "A stick from the campus hockey field. Not many schools have one."
+    "d": "A stick from the campus hockey field. Not many schools have one.",
+    "h": "A field for a rare stick sport"
    }
   },
   {
@@ -318,12 +326,14 @@
    "icon": "⭕",
    "n": "오륜 수건",
    "d": "오륜관 훈련 뒤 목에 두르는 다섯 색 줄무늬 수건.",
+   "h": "다섯 고리를 이름에 단 훈련관",
    "at": {
     "near": "^오륜관$"
    },
    "en": {
     "n": "Five ring towel",
-    "d": "A towel striped in five colors, worn around the neck after training in Oryun Hall."
+    "d": "A towel striped in five colors, worn around the neck after training in Oryun Hall.",
+    "h": "The training hall named for five rings"
    }
   },
   {
@@ -331,12 +341,14 @@
    "icon": "🌿",
    "n": "월계수 잎",
    "d": "월계관 앞에서 주운 잎 하나. 엮으면 우승자 관이 된다.",
+   "h": "우승자의 관을 이름에 단 건물",
    "at": {
     "near": "^월계관$"
    },
    "en": {
     "n": "Laurel leaf",
-    "d": "A leaf picked up by Wolgye Hall. Weave enough of them and you have a champion's crown."
+    "d": "A leaf picked up by Wolgye Hall. Weave enough of them and you have a champion's crown.",
+    "h": "The building named for a victor's crown"
    }
   },
   {
@@ -344,12 +356,14 @@
    "icon": "⏰",
    "n": "새벽 알람시계",
    "d": "기숙사 방마다 하나씩 있을 것 같은 시계. 바늘이 새벽 훈련 시간에 맞춰져 있다.",
+   "h": "새벽 훈련 전날 불이 일찍 꺼지는 방들",
    "at": {
     "near": "^기숙사$"
    },
    "en": {
     "n": "Dawn alarm clock",
-    "d": "The kind of clock every dorm room seems to have, set for morning training."
+    "d": "The kind of clock every dorm room seems to have, set for morning training.",
+    "h": "Rooms whose lights go out early before dawn training"
    }
   },
   {
@@ -357,12 +371,14 @@
    "icon": "🥇",
    "n": "연습 메달",
    "d": "승리관 근처에서 반짝이던 메달. 진짜 메달은 아니지만 목에 걸면 기분은 진짜다.",
+   "h": "이긴다는 말을 이름에 단 훈련장",
    "at": {
     "near": "^승리관$"
    },
    "en": {
     "n": "Practice medal",
-    "d": "A medal glinting near Victory Hall. Not a real one, but wearing it feels real enough."
+    "d": "A medal glinting near Victory Hall. Not a real one, but wearing it feels real enough.",
+    "h": "The training hall whose name means victory"
    }
   },
   {
@@ -370,12 +386,14 @@
    "icon": "👍",
    "n": "엄지 척 스티커",
    "d": "올림픽공원 엄지 조각을 본뜬 스티커. 기록표에 붙이면 딱이다.",
+   "h": "공원의 커다란 손가락 조각",
    "at": {
     "poi": "^엄지손가락$"
    },
    "en": {
     "n": "Thumbs up sticker",
-    "d": "A sticker modeled on the park's thumb sculpture. Perfect for a training log."
+    "d": "A sticker modeled on the park's thumb sculpture. Perfect for a training log.",
+    "h": "The giant finger sculpture in the park"
    }
   },
   {
@@ -383,12 +401,14 @@
    "icon": "🚴",
    "n": "사이클 장갑",
    "d": "벨로드롬 가는 길에 떨어진 손가락 없는 장갑.",
+   "h": "88올림픽 자전거 경기장",
    "at": {
     "area": "^벨로드롬$"
    },
    "en": {
     "n": "Cycling gloves",
-    "d": "Fingerless gloves dropped on the way to the velodrome."
+    "d": "Fingerless gloves dropped on the way to the velodrome.",
+    "h": "The 1988 Olympic cycling arena"
    }
   },
   {
@@ -396,13 +416,15 @@
    "icon": "🎟️",
    "n": "천마축제 손목띠",
    "d": "축제 날 받은 손목띠. 운동복 아닌 옷에 차고 있으면 더 눈에 띈다.",
+   "h": "축제 무대가 서는 잔디 마당",
    "at": {
     "area": "^88잔디마당$",
     "near": "^학생회관$"
    },
    "en": {
     "n": "Cheonma Festival wristband",
-    "d": "A wristband from festival day. It stands out more on clothes that aren't training gear."
+    "d": "A wristband from festival day. It stands out more on clothes that aren't training gear.",
+    "h": "The lawn where the festival stage stands"
    }
   }
  ],
@@ -426,6 +448,10 @@
     "1985년에 송파로 왔으니까 우리 이웃은 처음부터 올림픽공원이야.",
     "날개 깃털 같은 거 떨어져 있으면 시합 가방에 넣어 가. 효과는 장담 못 해."
    ],
+   "after": [
+    "잔디마당까지 걸었네. 공릉동 건물 한쪽에서 시작한 학교가 이만큼 넓은 데로 이사 온 거야.",
+    "내일 시합 끝나면 나도 여기 누워 있을 거야. 이기든 지든."
+   ],
    "en": {
     "n": "Athlete at the Cheonma statue",
     "role": "A junior athlete who takes a photo here before every match",
@@ -434,6 +460,10 @@
      "In 1977 classes were held in a corner of an engineering building in Gongneung-dong. Never enough field space.",
      "We moved to Songpa in 1985, so Olympic Park has been our neighbor from the start.",
      "If you spot a wing feather, put it in your match bag. No guarantees."
+    ],
+    "after": [
+     "You walked to the lawn. A school that began in a corner of someone else's building in Gongneung-dong moved somewhere this wide.",
+     "After tomorrow's match I'll be lying right here. Win or lose."
     ]
    }
   },
@@ -453,6 +483,10 @@
     "웃긴 게, 쉬는 날에도 정신 차려 보면 올림픽공원에서 뛰고 있어.",
     "공원 쪽 길 한번 걸어 봐. 호숫가 돌다 보면 몇 바퀴째인지 세고 있을걸."
    ],
+   "after": [
+    "축제 무대까지 다 걸었어? 몇 바퀴째였는지 셌어? 나는 세다가 잊었어.",
+    "봄 축제 날 와 봐. 그날만큼은 다들 운동복 말고 다른 옷이야."
+   ],
    "en": {
     "n": "Dawn training roommate",
     "role": "A sophomore who turns off the lights at nine",
@@ -461,6 +495,10 @@
      "Phys ed students pay no tuition and live in the dorm until graduation. The room is basically a waiting room for practice.",
      "Funny thing is, even on days off I find myself running in Olympic Park.",
      "Walk the park route sometime. Around the lake you'll catch yourself counting laps."
+    ],
+    "after": [
+     "You walked all the way to the festival stage? Did you count the laps? I lost count.",
+     "Come on spring festival day. That's the one day nobody's in training gear."
     ]
    }
   },
@@ -528,6 +566,10 @@
     "승리관, 필승관, 월계관, 오륜관. 이름만 읽어도 허리가 펴지죠? 하나씩 들어가 보세요.",
     "아, 핀 하나가 굴러 나갔는데 혹시 보셨어요?"
    ],
+   "after": [
+    "월계관까지 다 들여다봤어요? 이름이 다 이기는 말이라 들어갈 때마다 허리가 펴져요.",
+    "다음엔 볼링장에서 한 게임 해요. 핀 하나는 아직 못 찾았지만요."
+   ],
    "en": {
     "n": "Bowling alley freshman",
     "role": "A freshman who helps polish balls at the bowling alley",
@@ -536,6 +578,10 @@
      "This building also has indoor tennis courts and a fencing hall. Every floor sounds different.",
      "Victory Hall, Certain Victory Hall, Laurel Hall, Olympic Rings Hall. The names alone make you stand up straight. Visit each one.",
      "Oh, a pin rolled out of here. Have you seen it?"
+    ],
+    "after": [
+     "Did you look in on every hall up to Laurel Hall? Every name means winning, so you stand up straighter each time.",
+     "Next time, let's bowl a game. I still haven't found that one pin, though."
     ]
    }
   }

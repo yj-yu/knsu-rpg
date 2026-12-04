@@ -405,5 +405,139 @@
     "d": "A wristband from festival day. It stands out more on clothes that aren't training gear."
    }
   }
+ ],
+ "folks": [
+  {
+   "id": "statueathlete",
+   "icon": "🐎",
+   "n": "천마상 앞 선수",
+   "role": "시합 전날마다 천마상 사진을 찍는 3학년 선수",
+   "at": {
+    "c": [
+     -21.1,
+     -37.4
+    ]
+   },
+   "trail": "cheonmaroad",
+   "find": "wingfeather",
+   "lines": [
+    "내일 시합이라 한 장 찍으러 왔어. 믿든 말든 손해는 없잖아.",
+    "1977년엔 공릉동 서울대 공대 건물 한쪽에서 수업했대. 운동장이 늘 모자랐다더라.",
+    "1985년에 송파로 왔으니까 우리 이웃은 처음부터 올림픽공원이야.",
+    "날개 깃털 같은 거 떨어져 있으면 시합 가방에 넣어 가. 효과는 장담 못 해."
+   ],
+   "en": {
+    "n": "Athlete at the Cheonma statue",
+    "role": "A junior athlete who takes a photo here before every match",
+    "lines": [
+     "Big match tomorrow, so I came for a photo. Believe it or not, it can't hurt.",
+     "In 1977 classes were held in a corner of an engineering building in Gongneung-dong. Never enough field space.",
+     "We moved to Songpa in 1985, so Olympic Park has been our neighbor from the start.",
+     "If you spot a wing feather, put it in your match bag. No guarantees."
+    ]
+   }
+  },
+  {
+   "id": "dawnrunner",
+   "icon": "⏰",
+   "n": "새벽 훈련 룸메이트",
+   "role": "밤 아홉 시면 불을 끄는 체육학과 2학년",
+   "at": {
+    "near": "^기숙사$"
+   },
+   "trail": "parkside",
+   "find": "alarm",
+   "lines": [
+    "벌써 자려고? 아니, 나 말이야. 내일 새벽 훈련이라 일찍 자야 해.",
+    "체육학과는 등록금 안 내고 졸업까지 기숙사에서 살아. 그래서 방이 거의 훈련장 대기실이야.",
+    "웃긴 게, 쉬는 날에도 정신 차려 보면 올림픽공원에서 뛰고 있어.",
+    "공원 쪽 길 한번 걸어 봐. 호숫가 돌다 보면 몇 바퀴째인지 세고 있을걸."
+   ],
+   "en": {
+    "n": "Dawn training roommate",
+    "role": "A sophomore who turns off the lights at nine",
+    "lines": [
+     "Going to bed already? Oh, me. Dawn training tomorrow, so I sleep early.",
+     "Phys ed students pay no tuition and live in the dorm until graduation. The room is basically a waiting room for practice.",
+     "Funny thing is, even on days off I find myself running in Olympic Park.",
+     "Walk the park route sometime. Around the lake you'll catch yourself counting laps."
+    ]
+   }
+  },
+  {
+   "id": "thumbneighbor",
+   "icon": "👍",
+   "n": "올림픽공원 산책 주민",
+   "role": "강아지와 공원을 도는 오륜동 주민",
+   "at": {
+    "poi": "^엄지손가락$"
+   },
+   "find": "thumb",
+   "lines": [
+    "이 엄지 조각 앞에서 학생들이 사진을 많이 찍더라고. 기록 줄인 날인가 봐.",
+    "저 너머 벨로드롬은 88올림픽 사이클 경기 때 지은 거야. 학생들한텐 이웃집이지.",
+    "우리 강아지도 여기 학생들이 뛰는 걸 보면 덩달아 달리려고 해. 숨은 내가 차지만."
+   ],
+   "en": {
+    "n": "Olympic Park walker",
+    "role": "An Oryun-dong local who walks the park with a dog",
+    "lines": [
+     "Students take lots of photos in front of this giant thumb. Must be personal-best days.",
+     "The velodrome over there was built for cycling at the '88 Olympics. To students it's the house next door.",
+     "My dog tries to race whenever the students run by. I'm the one who gets out of breath."
+    ]
+   }
+  },
+  {
+   "id": "cheonmasuit",
+   "icon": "🦄",
+   "n": "천마 탈 응원단",
+   "role": "축제 날 천마 인형 탈을 쓰는 응원단원",
+   "at": {
+    "area": "^88잔디마당$"
+   },
+   "find": "festband",
+   "lines": [
+    "안녕하세요! 오늘은 천마 탈 쓰고 나왔어요. 날개가 커서 문 지나갈 때 조심해야 해요.",
+    "봄에서 초여름 사이 천마축제 날엔 다들 운동복 말고 다른 옷을 입고 나와요. 친구 얼굴을 두 번 봐야 알아봐요.",
+    "무대 앞에서 손목띠 하나 흘렸어요. 주우면 차고 다니세요."
+   ],
+   "en": {
+    "n": "Cheonma mascot cheerleader",
+    "role": "A cheer squad member who wears the winged horse suit on festival day",
+    "lines": [
+     "Hello! I'm in the Cheonma suit today. The wings are big, so doorways take care.",
+     "On Cheonma Festival day, late spring to early summer, everyone shows up in something other than training gear. You look twice to recognize friends.",
+     "I dropped a wristband by the stage. Wear it if you find it."
+    ]
+   }
+  },
+  {
+   "id": "bowler",
+   "icon": "🎳",
+   "n": "볼링장 지기 새내기",
+   "role": "체육과학관 볼링장에서 공 닦는 걸 돕는 새내기",
+   "at": {
+    "near": "^체육과학관$"
+   },
+   "trail": "winnames",
+   "find": "bowlingpin",
+   "lines": [
+    "학교에 볼링장이 있다고 하면 친구들이 꼭 한 번 더 물어봐요.",
+    "이 건물엔 실내 테니스장이랑 펜싱장도 있어요. 층마다 소리가 달라요.",
+    "승리관, 필승관, 월계관, 오륜관. 이름만 읽어도 허리가 펴지죠? 하나씩 들어가 보세요.",
+    "아, 핀 하나가 굴러 나갔는데 혹시 보셨어요?"
+   ],
+   "en": {
+    "n": "Bowling alley freshman",
+    "role": "A freshman who helps polish balls at the bowling alley",
+    "lines": [
+     "When I say our school has a bowling alley, friends always ask twice.",
+     "This building also has indoor tennis courts and a fencing hall. Every floor sounds different.",
+     "Victory Hall, Certain Victory Hall, Laurel Hall, Olympic Rings Hall. The names alone make you stand up straight. Visit each one.",
+     "Oh, a pin rolled out of here. Have you seen it?"
+    ]
+   }
+  }
  ]
 }

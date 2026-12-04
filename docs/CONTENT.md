@@ -13,3 +13,9 @@
 | 상징 조형물 천마상 | 나무위키 「한국체육대학교」 https://namu.wiki/w/한국체육대학교 |
 | 송파 이전 이유(공릉동 공간 부족, 1988 서울올림픽 시설 공사) | 영어 위키백과 「Korea National Sport University」 https://en.wikipedia.org/wiki/Korea_National_Sport_University |
 | 천마축제(2025년 5월 15~16일, 2026년 6월 2일), 게임 속 이달의 행사 | https://www.knsu.ac.kr/knsu/unilife/notice.do?mode=view&articleNo=55726 |
+
+## 이야기 길(tales.json)
+- 이야기 길과 명물 찾기(campus-tales.js)는 위 facts.json 출처(공릉동 개교, 1985년 송파 이전과 그 이유, 천마상, 천마축제, 승리관, 오륜관, 체육과학관 종목, 체육학과 등록금 면제와 기숙사)를 다시 엮었다. 문장은 새로 썼다.
+- 체육학과 학생 전원 기숙사, 등록금 면제: 영어 위키백과 https://en.wikipedia.org/wiki/Korea_National_Sport_University , 한국어 위키백과 https://ko.wikipedia.org/wiki/한국체육대학교
+- 올림픽공원 조각공원, 88서울올림픽 시설: 서울시 내 손안에 서울 https://mediahub.seoul.go.kr/archives/1279704 , https://mediahub.seoul.go.kr/archives/2002378
+- 88호수, 엄지손가락 조각, 벨로드롬, 88잔디마당 자리: OpenStreetMap 이름. 천마상 앞 사진 이야기는 lore.json 소재로 지어낸 것이라 "~라는 사람이 있다"로 썼다.

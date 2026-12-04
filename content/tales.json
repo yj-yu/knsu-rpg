@@ -1,0 +1,409 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "cheonmaroad",
+   "icon": "🐴",
+   "n": "공릉동에서 오륜동까지",
+   "xp": 80,
+   "intro": "1977년 공릉동의 남의 학교 건물 한쪽에서 시작한 학교가 어떻게 올림픽공원 옆까지 왔을까. 천마를 따라 이사 길을 거꾸로 짚어 보자.",
+   "steps": [
+    {
+     "at": {
+      "near": "^본관$"
+     },
+     "n": "본관",
+     "t": "1977년 3월, 첫 수업은 공릉동 서울대 공대 건물 안에서 열렸다. 이듬해 공릉동에 제 건물을 얻었지만 운동장이 늘 모자랐다고 한다.",
+     "en": {
+      "n": "Main Building",
+      "t": "In March 1977 the first classes met inside an engineering college building in Gongneung-dong. A building of its own came the next year, but there was never enough room to train."
+     }
+    },
+    {
+     "at": {
+      "c": [
+       -21.1,
+       -37.4
+      ],
+      "near": "^본관$"
+     },
+     "n": "천마상",
+     "t": "날개 달린 말이 앞발을 들고 섰다. 시합 전날 이 앞에서 사진을 찍으면 왠지 잘 풀릴 것 같다는 사람이 있다. 믿든 말든 한 장 찍고 가도 손해는 없다.",
+     "en": {
+      "n": "Cheonma Statue",
+      "t": "A winged horse rears up on its hind legs. Some say a photo here the day before a match just feels lucky. Believe it or not, one picture costs nothing."
+     }
+    },
+    {
+     "at": {
+      "c": [
+       -369.8,
+       136.3
+      ],
+      "area": "^88잔디마당$"
+     },
+     "n": "88서울올림픽 기념비",
+     "t": "1985년 여름, 학교는 송파로 짐을 옮겼다. 좁은 공릉동 사정에 서울올림픽 시설 공사가 맞물린 이사였다. 그래서 이 학교의 이웃은 처음부터 올림픽공원이다.",
+     "en": {
+      "n": "1988 Seoul Olympics Monument",
+      "t": "In the summer of 1985 the school packed up for Songpa. Cramped quarters in Gongneung-dong met the building boom for the Seoul Olympics, so from day one the school's neighbor has been Olympic Park."
+     }
+    },
+    {
+     "at": {
+      "area": "^88잔디마당$"
+     },
+     "n": "88잔디마당",
+     "t": "올림픽 이름이 붙은 넓은 잔디밭. 한때 공대 건물 한쪽을 빌려 쓰던 학교가 이제는 이런 땅을 앞마당처럼 둔다.",
+     "en": {
+      "n": "88 Lawn Field",
+      "t": "A wide lawn named for the Olympics. A school that once borrowed a corner of someone else's building now treats ground like this as its front yard."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "한체대가 처음 문을 연 곳은 어디였을까요?",
+    "o": [
+     "공릉동 서울대 공대 건물 안",
+     "올림픽공원 체조경기장",
+     "잠실종합운동장"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Where did KNSU first open its doors?",
+     "o": [
+      "Inside an SNU engineering building in Gongneung-dong",
+      "The Olympic Park gymnastics arena",
+      "Jamsil Sports Complex"
+     ]
+    }
+   },
+   "en": {
+    "n": "From Gongneung to Oryun",
+    "intro": "In 1977 the school started out in a corner of someone else's building in Gongneung-dong. How did it end up next to Olympic Park? Follow the winged horse and trace the move backward."
+   }
+  },
+  {
+   "id": "winnames",
+   "icon": "🥇",
+   "n": "이름부터 이기는 건물들",
+   "xp": 80,
+   "intro": "승리관, 필승관, 월계관, 오륜관. 건물 이름만 읽어도 기합이 들어간다. 안에서 무슨 종목이 땀을 흘리는지 하나씩 들여다보자.",
+   "steps": [
+    {
+     "at": {
+      "near": "^승리관$"
+     },
+     "n": "승리관",
+     "t": "레슬링, 유도, 태권도, 사격, 체조, 배드민턴, 탁구까지 한 지붕 아래 모였다. 문 앞을 지나면 이름 그대로 이기려는 소리가 새어 나온다.",
+     "en": {
+      "n": "Victory Hall",
+      "t": "Wrestling, judo, taekwondo, shooting, gymnastics, badminton and table tennis all share one roof. Walk past the door and you hear exactly what the name promises."
+     }
+    },
+    {
+     "at": {
+      "near": "^오륜관$"
+     },
+     "n": "오륜관",
+     "t": "이름은 올림픽 오륜에서 왔다. 역도, 핸드볼, 복싱에 근대5종과 사이클 선수까지 드나들어서 들어갈 때마다 풍경이 바뀐다.",
+     "en": {
+      "n": "Oryun Hall",
+      "t": "Named for the five Olympic rings. Weightlifting, handball, boxing, modern pentathlon and cycling all pass through, so the scene changes every visit."
+     }
+    },
+    {
+     "at": {
+      "near": "^체육과학관$"
+     },
+     "n": "체육과학관",
+     "t": "볼링장, 실내 테니스장, 펜싱장이 있는 건물이다. 학교에 볼링장이 있다고 하면 친구들이 꼭 한 번 더 물어본다.",
+     "en": {
+      "n": "Sports Science Hall",
+      "t": "This building holds a bowling alley, indoor tennis courts and a fencing hall. Tell friends your school has a bowling alley and they always ask twice."
+     }
+    },
+    {
+     "at": {
+      "near": "^실내수영장$"
+     },
+     "n": "실내수영장",
+     "t": "레인마다 물살 가르는 소리가 겹친다. 방학이 되면 학기 중보다 더 붐빈다는 게 이 학교다운 점이다.",
+     "en": {
+      "n": "Indoor Swimming Pool",
+      "t": "The sound of strokes overlaps lane after lane. Very on brand: it gets busier during vacation than during the semester."
+     }
+    },
+    {
+     "at": {
+      "near": "^월계관$"
+     },
+     "n": "월계관",
+     "t": "월계관은 이긴 사람이 쓰는 잎사귀 관이다. 이름을 이렇게 지어 놓으면 지나가는 사람도 괜히 허리를 편다.",
+     "en": {
+      "n": "Wolgye Hall",
+      "t": "A laurel wreath is what the winner wears. Give a building that name and even passersby straighten their backs."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "볼링장과 펜싱장이 있는 건물은?",
+    "o": [
+     "체육과학관",
+     "승리관",
+     "월계관"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Which building has the bowling alley and fencing hall?",
+     "o": [
+      "Sports Science Hall",
+      "Victory Hall",
+      "Wolgye Hall"
+     ]
+    }
+   },
+   "en": {
+    "n": "Buildings Named to Win",
+    "intro": "Victory Hall, Certain Victory Hall, Laurel Hall, Five Rings Hall. Just reading the names gets your blood up. Look inside each one and see which sports are sweating there."
+   }
+  },
+  {
+   "id": "parkside",
+   "icon": "🌳",
+   "n": "올림픽공원 옆 쉬는 날",
+   "xp": 70,
+   "intro": "훈련 없는 날에도 한체대 학생은 결국 올림픽공원에서 뛰고 있다는 말이 있다. 기숙사에서 나와 공원 쪽으로 천천히 걸어 보자.",
+   "steps": [
+    {
+     "at": {
+      "near": "^기숙사$"
+     },
+     "n": "기숙사",
+     "t": "체육학과 학생은 등록금을 내지 않고 졸업까지 기숙사에서 산다. 불이 일찍 꺼지는 건 다음 날 새벽 훈련 때문이다.",
+     "en": {
+      "n": "Dormitory",
+      "t": "Physical education majors pay no tuition and live in the dorms until graduation. Lights go out early because dawn training comes early."
+     }
+    },
+    {
+     "at": {
+      "spot": "lake",
+      "area": "^88호수$"
+     },
+     "n": "88호수",
+     "t": "공원 안 호수. 쉬는 날 산책을 나와도 어느새 호숫가를 몇 바퀴 돌았는지 세고 있다. 거리를 재는 건 몸에 밴 습관이다.",
+     "en": {
+      "n": "88 Lake",
+      "t": "A lake inside the park. Even on a lazy day off you catch yourself counting laps around it. Measuring distance is a habit that sticks."
+     }
+    },
+    {
+     "at": {
+      "poi": "^엄지손가락$"
+     },
+     "n": "엄지손가락 조각",
+     "t": "공원 조각 사이에 거대한 엄지 하나가 솟아 있다. 기록을 줄인 날이면 친구 대신 이 엄지가 칭찬해 주는 것 같다.",
+     "en": {
+      "n": "Thumb Sculpture",
+      "t": "Among the park's sculptures a giant thumb points at the sky. On a personal best day it feels like a thumbs up from the park itself."
+     }
+    },
+    {
+     "at": {
+      "area": "^벨로드롬$"
+     },
+     "n": "벨로드롬",
+     "t": "88올림픽 사이클 경기를 위해 지은 경기장. 오륜관에서 훈련하는 사이클 선수에게는 이웃집 같은 곳이다.",
+     "en": {
+      "n": "Velodrome",
+      "t": "Built for cycling at the 1988 Olympics. For the cyclists who train in Oryun Hall, it is practically the house next door."
+     }
+    },
+    {
+     "at": {
+      "area": "^88잔디마당$"
+     },
+     "n": "천마축제 무대",
+     "t": "봄에서 초여름 사이 천마축제가 열리면 다들 운동복 말고 다른 옷을 입고 나온다. 매일 보던 친구 얼굴을 두 번 확인하게 되는 날이다.",
+     "en": {
+      "n": "Cheonma Festival Stage",
+      "t": "When the Cheonma Festival comes around in late spring, everyone shows up in something other than training gear. You end up double checking faces you see every day."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "한체대 학교 축제의 이름은?",
+    "o": [
+     "천마축제",
+     "오륜축제",
+     "월계제"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What is KNSU's school festival called?",
+     "o": [
+      "Cheonma Festival",
+      "Oryun Festival",
+      "Laurel Festival"
+     ]
+    }
+   },
+   "en": {
+    "n": "A Day Off by Olympic Park",
+    "intro": "They say that even with no practice scheduled, KNSU students end up running in Olympic Park anyway. Leave the dorm and stroll toward the park."
+   }
+  }
+ ],
+ "finds": [
+  {
+   "id": "wingfeather",
+   "icon": "🪶",
+   "n": "천마 깃털",
+   "d": "천마상 날개에서 떨어진 듯한 하얀 깃털. 시합 가방에 넣어 가는 사람이 있다.",
+   "at": {
+    "c": [
+     -21.1,
+     -37.4
+    ],
+    "near": "^본관$"
+   },
+   "en": {
+    "n": "Cheonma feather",
+    "d": "A white feather, as if dropped from the statue's wings. Some people tuck one in their match bag."
+   }
+  },
+  {
+   "id": "bowlingpin",
+   "icon": "🎳",
+   "n": "체육과학관 볼링핀",
+   "d": "학교 안 볼링장에서 굴러 나온 핀 하나.",
+   "at": {
+    "near": "^체육과학관$"
+   },
+   "en": {
+    "n": "Bowling pin",
+    "d": "A pin that rolled out of the on-campus bowling alley."
+   }
+  },
+  {
+   "id": "goggles",
+   "icon": "🥽",
+   "n": "수경",
+   "d": "실내수영장 옆 벤치에 남은 수경. 물 냄새가 아직 배어 있다.",
+   "at": {
+    "near": "^실내수영장$"
+   },
+   "en": {
+    "n": "Swim goggles",
+    "d": "Goggles left on a bench by the pool. They still smell of chlorine."
+   }
+  },
+  {
+   "id": "hockeystick",
+   "icon": "🏑",
+   "n": "하키 스틱",
+   "d": "캠퍼스 하키장에서 쓰던 스틱. 하키장 있는 학교는 흔하지 않다.",
+   "at": {
+    "spot": "hockey",
+    "area": "^하키장$"
+   },
+   "en": {
+    "n": "Hockey stick",
+    "d": "A stick from the campus hockey field. Not many schools have one."
+   }
+  },
+  {
+   "id": "ringtowel",
+   "icon": "⭕",
+   "n": "오륜 수건",
+   "d": "오륜관 훈련 뒤 목에 두르는 다섯 색 줄무늬 수건.",
+   "at": {
+    "near": "^오륜관$"
+   },
+   "en": {
+    "n": "Five ring towel",
+    "d": "A towel striped in five colors, worn around the neck after training in Oryun Hall."
+   }
+  },
+  {
+   "id": "laurel",
+   "icon": "🌿",
+   "n": "월계수 잎",
+   "d": "월계관 앞에서 주운 잎 하나. 엮으면 우승자 관이 된다.",
+   "at": {
+    "near": "^월계관$"
+   },
+   "en": {
+    "n": "Laurel leaf",
+    "d": "A leaf picked up by Wolgye Hall. Weave enough of them and you have a champion's crown."
+   }
+  },
+  {
+   "id": "alarm",
+   "icon": "⏰",
+   "n": "새벽 알람시계",
+   "d": "기숙사 방마다 하나씩 있을 것 같은 시계. 바늘이 새벽 훈련 시간에 맞춰져 있다.",
+   "at": {
+    "near": "^기숙사$"
+   },
+   "en": {
+    "n": "Dawn alarm clock",
+    "d": "The kind of clock every dorm room seems to have, set for morning training."
+   }
+  },
+  {
+   "id": "medal",
+   "icon": "🥇",
+   "n": "연습 메달",
+   "d": "승리관 근처에서 반짝이던 메달. 진짜 메달은 아니지만 목에 걸면 기분은 진짜다.",
+   "at": {
+    "near": "^승리관$"
+   },
+   "en": {
+    "n": "Practice medal",
+    "d": "A medal glinting near Victory Hall. Not a real one, but wearing it feels real enough."
+   }
+  },
+  {
+   "id": "thumb",
+   "icon": "👍",
+   "n": "엄지 척 스티커",
+   "d": "올림픽공원 엄지 조각을 본뜬 스티커. 기록표에 붙이면 딱이다.",
+   "at": {
+    "poi": "^엄지손가락$"
+   },
+   "en": {
+    "n": "Thumbs up sticker",
+    "d": "A sticker modeled on the park's thumb sculpture. Perfect for a training log."
+   }
+  },
+  {
+   "id": "cyclegloves",
+   "icon": "🚴",
+   "n": "사이클 장갑",
+   "d": "벨로드롬 가는 길에 떨어진 손가락 없는 장갑.",
+   "at": {
+    "area": "^벨로드롬$"
+   },
+   "en": {
+    "n": "Cycling gloves",
+    "d": "Fingerless gloves dropped on the way to the velodrome."
+   }
+  },
+  {
+   "id": "festband",
+   "icon": "🎟️",
+   "n": "천마축제 손목띠",
+   "d": "축제 날 받은 손목띠. 운동복 아닌 옷에 차고 있으면 더 눈에 띈다.",
+   "at": {
+    "area": "^88잔디마당$",
+    "near": "^학생회관$"
+   },
+   "en": {
+    "n": "Cheonma Festival wristband",
+    "d": "A wristband from festival day. It stands out more on clothes that aren't training gear."
+   }
+  }
+ ]
+}

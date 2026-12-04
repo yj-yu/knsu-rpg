@@ -19,3 +19,4 @@
 - 체육학과 학생 전원 기숙사, 등록금 면제: 영어 위키백과 https://en.wikipedia.org/wiki/Korea_National_Sport_University , 한국어 위키백과 https://ko.wikipedia.org/wiki/한국체육대학교
 - 올림픽공원 조각공원, 88서울올림픽 시설: 서울시 내 손안에 서울 https://mediahub.seoul.go.kr/archives/1279704 , https://mediahub.seoul.go.kr/archives/2002378
 - 88호수, 엄지손가락 조각, 벨로드롬, 88잔디마당 자리: OpenStreetMap 이름. 천마상 앞 사진 이야기는 lore.json 소재로 지어낸 것이라 "~라는 사람이 있다"로 썼다.
+- 동아리: 한국체육대학교 2025년 동아리 현황 https://www.knsu.ac.kr/knsu/unilife/years-of-2025.do (보드게임, 요리 칸은 목록에 없어 기본 천막)

@@ -539,5 +539,13 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {"n": "밴드 동아리 봉우리", "d": "악기마다 따로 연습하다 모여 합주를 맞춘다. 교내외 무대에 밴드로 선다.", "en": {"n": "Bongwoori band club", "d": "Each player practices alone, then they come together to tighten the ensemble. They play as a band on and off campus."}},
+  {"n": "농구 동아리 칸스(Kance)", "d": "여러 학과가 모인 학교 하나뿐인 농구 동아리. 대회에 학교 이름을 달고 나간다.", "en": {"n": "Kance basketball club", "d": "The only basketball club on campus, with members from many departments. They carry the school's name into tournaments."}},
+  {"n": "사진 동아리 한장", "d": "찍고 고르고 다듬어 한 장을 남긴다. 경기장 사진은 동아리의 단골 주제다.", "en": {"n": "Hanjang photography club", "d": "Shoot, choose, edit, and keep one frame. Game day shots are a club favorite."}},
+  null,
+  {"n": "스포츠과학 학술 동아리 AXIS", "d": "운동과 몸의 원리를 공부하고 직접 훈련에 적용해 본다. 오늘 주제는 근육이 피로해지는 이유.", "en": {"n": "AXIS sports science club", "d": "They study how the body works in exercise and try it out in training. Today's topic is why muscles get tired."}},
+  null
  ]
 }

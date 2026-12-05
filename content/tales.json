@@ -253,6 +253,80 @@
     "n": "A Day Off by Olympic Park",
     "intro": "They say that even with no practice scheduled, KNSU students end up running in Olympic Park anyway. Leave the dorm and stroll toward the park."
    }
+  },
+  {
+   "id": "mongchon",
+   "icon": "🏯",
+   "n": "옆 공원 흙성 한 바퀴",
+   "intro": "학교 옆 올림픽공원 안에는 1600년 넘은 흙성이 있다. 올림픽 경기장을 지으려다 백제 도성 하나를 다시 찾은 이야기를 아침 달리기 길로 따라가 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "area": "^성내천$"
+     },
+     "n": "성내천",
+     "t": "한강으로 흘러드는 이 개울이 옛 성의 물길이었다. 성 서쪽과 북쪽에 판 해자는 성내천 물을 끌어 만든 것으로 본다. 아침마다 이 물길을 따라 뛰는 사람들은 백제 해자를 따라 뛰는 셈이다.",
+     "en": {
+      "n": "Seongnaecheon",
+      "t": "This stream flowing into the Han River was once the fortress's waterway. The moat dug along the west and north walls is thought to have drawn its water from here, so the morning joggers along it are running beside a Baekje moat."
+     }
+    },
+    {
+     "at": {
+      "area": "^올림픽공원$"
+     },
+     "n": "몽촌토성",
+     "t": "1982년 7월 22일 사적이 되었다. 둘레 땅이 88올림픽 경기장 자리로 정해지자 1983년부터 1989년까지 여섯 번 땅을 파 조사했다. 경기장을 짓다가 도성을 찾은 셈이다.",
+     "en": {
+      "n": "Mongchon Fortress",
+      "t": "It became a national historic site on July 22, 1982. Once the land around it was chosen for the 1988 Olympic venues, it was excavated six times between 1983 and 1989. They went to build stadiums and found a capital."
+     }
+    },
+    {
+     "at": {
+      "poi": "^올림픽공원 장미광장$"
+     },
+     "n": "나무 울타리 자리",
+     "t": "서북쪽 성벽에는 나무 울타리를 둘렀다. 굵은 기둥을 1.8미터쯤 사이를 두고 박아 흙벽을 받쳤다. 땅속에서는 백제 토기뿐 아니라 중국 도자기 조각과 고구려 토기도 나왔다.",
+     "en": {
+      "n": "Where the palisade stood",
+      "t": "A wooden palisade ran along the northwest wall, its main posts set about 1.8 meters apart to brace the earthen wall. The ground gave up not just Baekje pottery but shards of Chinese ceramics and Goguryeo ware too."
+     }
+    },
+    {
+     "at": {
+      "area": "^한체대 트랙$"
+     },
+     "n": "다져 쌓기",
+     "t": "성벽은 찰흙과 모래흙을 5~10센티미터씩 번갈아 깔고 다져 쌓았다. 한 켜 한 켜 다진 벽이 1600년을 버텼다. 하루 한 바퀴씩 쌓는 훈련도 비슷한 원리다.",
+     "en": {
+      "n": "Layer by layer",
+      "t": "The walls were built by laying clay and sandy soil in alternating 5 to 10 centimeter layers and pounding each one down. Walls packed one layer at a time have stood for 1,600 years. Training one lap a day works on the same idea."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "몽촌토성을 다시 크게 발굴하게 된 계기는?",
+    "o": [
+     "88올림픽 경기장 짓기",
+     "지하철 공사",
+     "큰 홍수"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What led to the big excavation of Mongchon Fortress?",
+     "o": [
+      "Building the 1988 Olympic venues",
+      "Subway construction",
+      "A big flood"
+     ]
+    }
+   },
+   "en": {
+    "n": "A Lap Around the Earthen Fortress Next Door",
+    "intro": "Inside Olympic Park, right next to campus, stands an earthen fortress over 1,600 years old. Follow the story of how building Olympic venues turned up a Baekje capital, along a morning running route."
+   }
   }
  ],
  "finds": [
@@ -426,6 +500,21 @@
     "d": "A wristband from festival day. It stands out more on clothes that aren't training gear.",
     "h": "The lawn where the festival stage stands"
    }
+  },
+  {
+   "id": "potshard",
+   "icon": "🏺",
+   "n": "굽다리 접시 조각 모형",
+   "d": "몽촌토성에서 나온 백제 굽다리 접시를 본뜬 작은 모형.",
+   "h": "올림픽공원 안 흙성",
+   "at": {
+    "area": "^올림픽공원$"
+   },
+   "en": {
+    "n": "Replica pedestal dish shard",
+    "d": "A small replica of a Baekje pedestal dish found at Mongchon Fortress.",
+    "h": "The earthen fortress inside Olympic Park"
+   }
   }
  ],
  "folks": [
@@ -584,14 +673,75 @@
      "Next time, let's bowl a game. I still haven't found that one pin, though."
     ]
    }
+  },
+  {
+   "id": "fortrunner",
+   "icon": "🏃",
+   "n": "토성 길 새벽 달리기 학생",
+   "role": "새벽마다 성내천에서 토성 둘레를 뛰는 육상 전공 학생",
+   "at": {
+    "area": "^성내천$"
+   },
+   "trail": "mongchon",
+   "find": "potshard",
+   "lines": [
+    "새벽 훈련 코스가 토성 둘레예요. 언덕이 적당해서 다리 만들기에 좋아요.",
+    "처음엔 그냥 공원 언덕인 줄 알았어요. 백제 성벽 위를 뛰는 줄은 2학년 때 알았어요.",
+    "공원 안 어딘가에 토기 조각 모형이 떨어져 있대요. 뛰다가 본 사람은 많은데 멈춘 사람은 없어요."
+   ],
+   "after": [
+    "다 돌았어요? 이제 저 언덕이 다르게 보이죠. 저는 오르막만 보여요.",
+    "성벽은 한 켜씩 다져서 1600년 갔대요. 제 기록도 한 켜씩 다지는 중이에요."
+   ],
+   "en": {
+    "n": "Dawn fortress runner",
+    "role": "A track major who runs the fortress loop from Seongnaecheon every dawn",
+    "lines": [
+     "My dawn training route goes around the fortress. The slopes are just right for building legs.",
+     "At first I thought it was just a hill in the park. I didn't learn I was running on a Baekje wall until second year.",
+     "They say a replica pottery shard is lying somewhere in the park. Lots of runners have seen it. Nobody's stopped."
+    ],
+    "after": [
+     "Finished the loop? That hill looks different now, right? I still only see an uphill.",
+     "Those walls lasted 1,600 years one packed layer at a time. I'm packing my records the same way."
+    ]
+   }
   }
  ],
  "clubs": [
-  {"n": "밴드 동아리 봉우리", "d": "악기마다 따로 연습하다 모여 합주를 맞춘다. 교내외 무대에 밴드로 선다.", "en": {"n": "Bongwoori band club", "d": "Each player practices alone, then they come together to tighten the ensemble. They play as a band on and off campus."}},
-  {"n": "농구 동아리 칸스(Kance)", "d": "여러 학과가 모인 학교 하나뿐인 농구 동아리. 대회에 학교 이름을 달고 나간다.", "en": {"n": "Kance basketball club", "d": "The only basketball club on campus, with members from many departments. They carry the school's name into tournaments."}},
-  {"n": "사진 동아리 한장", "d": "찍고 고르고 다듬어 한 장을 남긴다. 경기장 사진은 동아리의 단골 주제다.", "en": {"n": "Hanjang photography club", "d": "Shoot, choose, edit, and keep one frame. Game day shots are a club favorite."}},
+  {
+   "n": "밴드 동아리 봉우리",
+   "d": "악기마다 따로 연습하다 모여 합주를 맞춘다. 교내외 무대에 밴드로 선다.",
+   "en": {
+    "n": "Bongwoori band club",
+    "d": "Each player practices alone, then they come together to tighten the ensemble. They play as a band on and off campus."
+   }
+  },
+  {
+   "n": "농구 동아리 칸스(Kance)",
+   "d": "여러 학과가 모인 학교 하나뿐인 농구 동아리. 대회에 학교 이름을 달고 나간다.",
+   "en": {
+    "n": "Kance basketball club",
+    "d": "The only basketball club on campus, with members from many departments. They carry the school's name into tournaments."
+   }
+  },
+  {
+   "n": "사진 동아리 한장",
+   "d": "찍고 고르고 다듬어 한 장을 남긴다. 경기장 사진은 동아리의 단골 주제다.",
+   "en": {
+    "n": "Hanjang photography club",
+    "d": "Shoot, choose, edit, and keep one frame. Game day shots are a club favorite."
+   }
+  },
   null,
-  {"n": "스포츠과학 학술 동아리 AXIS", "d": "운동과 몸의 원리를 공부하고 직접 훈련에 적용해 본다. 오늘 주제는 근육이 피로해지는 이유.", "en": {"n": "AXIS sports science club", "d": "They study how the body works in exercise and try it out in training. Today's topic is why muscles get tired."}},
+  {
+   "n": "스포츠과학 학술 동아리 AXIS",
+   "d": "운동과 몸의 원리를 공부하고 직접 훈련에 적용해 본다. 오늘 주제는 근육이 피로해지는 이유.",
+   "en": {
+    "n": "AXIS sports science club",
+    "d": "They study how the body works in exercise and try it out in training. Today's topic is why muscles get tired."
+   }
+  },
   null
  ]
 }

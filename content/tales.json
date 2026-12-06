@@ -327,6 +327,91 @@
     "n": "A Lap Around the Earthen Fortress Next Door",
     "intro": "Inside Olympic Park, right next to campus, stands an earthen fortress over 1,600 years old. Follow the story of how building Olympic venues turned up a Baekje capital, along a morning running route."
    }
+  },
+  {
+   "id": "athletevillage",
+   "icon": "🏟️",
+   "n": "선수촌에서 동네로",
+   "intro": "학교 둘레의 아파트 숲은 그냥 생긴 게 아니다. 올림픽 선수가 묵던 집이 동네가 되고, 옛 단지가 다시 지어지기까지를 걸어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "poi": "^서울체육고등학교 앞$"
+     },
+     "n": "한 땅에 모으기",
+     "t": "1981년 올림픽 유치가 정해지자 서울은 이듬해 계획을 다시 짰다. 자전거 경기장, 체조 경기장, 실내 체육관 둘, 선수촌 아파트에 체육학교까지 이 공원 땅으로 모았다. 그래서 이 동네엔 운동하는 학교가 줄지어 있다.",
+     "en": {
+      "n": "All on one plot",
+      "t": "Once the 1981 Olympic bid was won, Seoul redrew its plan the next year. A velodrome, a gymnastics hall, two indoor arenas, athletes' apartments and even a sports school were gathered onto this park land. That's why this neighborhood is lined with athletic schools."
+     }
+    },
+    {
+     "at": {
+      "area": "^올림픽선수기자촌1단지아파트$"
+     },
+     "n": "19개월 공사",
+     "t": "선수촌과 기자촌은 1984년 국제 공모로 설계를 고르고 1986년 11월에 첫 삽을 떴다. 건설사 묶음 13곳이 한꺼번에 달려들어 1988년 5월 30일, 19개월 만에 122동 5,540세대를 다 지었다. 6층에서 24층까지 부채꼴로 펼쳐 놓았다.",
+     "en": {
+      "n": "Nineteen months",
+      "t": "The design for the athletes' and press village was picked in a 1984 international competition, and ground was broken in November 1986. Thirteen builder groups worked at once and finished 122 buildings with 5,540 homes on May 30, 1988, nineteen months later, fanned out from 6 to 24 stories."
+     }
+    },
+    {
+     "at": {
+      "area": "^올림픽선수기자촌2단지아파트$"
+     },
+     "n": "161개 나라의 이웃",
+     "t": "1988년 9월 3일 선수촌이 문을 열고 33일 동안 161개 나라 선수와 임원 14,691명이 묵었다. 4,200명이 앉는 식당은 24시간 열려 있었다. 대회가 끝난 그해 12월 31일부터는 보통 사람들이 이삿짐을 들고 들어왔다.",
+     "en": {
+      "n": "Neighbors from 161 countries",
+      "t": "The village opened on September 3, 1988, and over 33 days it housed 14,691 athletes and officials from 161 countries. The dining hall seated 4,200 and never closed. From December 31 that year, ordinary families started carrying in their boxes."
+     }
+    },
+    {
+     "at": {
+      "area": "^올림픽파크 포레온아파트 1단지$"
+     },
+     "n": "멈춘 183일",
+     "t": "길 건너 옛 단지 5,930세대는 2017년부터 이사를 나가고 헐렸다. 새 단지는 공사비 다툼으로 2022년 4월 15일 공사가 통째로 멈췄다가 183일 만인 10월 17일에 다시 첫 삽을 떴다. 크레인이 반년 동안 그대로 서 있었다.",
+     "en": {
+      "n": "183 days of standstill",
+      "t": "Across the road, the old 5,930-home complex began moving out in 2017 and was torn down. The new one stopped completely on April 15, 2022 over a construction cost dispute, and broke ground a second time 183 days later, on October 17. The cranes just stood there for half a year."
+     }
+    },
+    {
+     "at": {
+      "area": "^올림픽파크 포레온아파트 2단지$"
+     },
+     "n": "1만 2천 세대",
+     "t": "다 지어진 단지는 85동 12,032세대, 가장 높은 동은 35층이다. 2024년 11월 27일 입주가 시작됐다. 이사를 나간 지 7년 만이다. 선수촌보다 두 배 넘게 크니, 아침 등교길 횡단보도가 붐빌 만하다.",
+     "en": {
+      "n": "Twelve thousand homes",
+      "t": "The finished complex has 85 buildings and 12,032 homes, the tallest at 35 stories. Move-in began on November 27, 2024, seven years after everyone moved out. It's more than twice the size of the Olympic village, so no wonder the morning crosswalks are busy."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "1988년 서울 올림픽 선수촌에는 몇 나라 선수와 임원이 묵었을까요?",
+    "o": [
+     "161개 나라",
+     "61개 나라",
+     "216개 나라"
+    ],
+    "a": 0,
+    "en": {
+     "q": "How many countries' athletes and officials stayed in the 1988 Seoul Olympic village?",
+     "o": [
+      "161 countries",
+      "61 countries",
+      "216 countries"
+     ]
+    }
+   },
+   "en": {
+    "n": "From Athletes' Village to Neighborhood",
+    "intro": "The apartment forest around campus didn't just happen. Walk from the homes Olympic athletes slept in to the old complex that was rebuilt next door."
+   }
   }
  ],
  "finds": [
